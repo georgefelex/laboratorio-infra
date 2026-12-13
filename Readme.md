@@ -16,3 +16,11 @@ Ambiente prático para estudar infraestrutura moderna.
 - DevSecOps
 - Zabbix
 - Grafana# Laboratório de Infraestrutura
+
+## Administração Linux
+
+- Gerenciamento de usuários
+- Controle de permissões
+- Monitoramento de processos
+- Administração de serviços
+- Diagnóstico de redes
